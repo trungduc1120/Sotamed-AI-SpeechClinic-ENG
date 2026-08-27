@@ -1,1 +1,0 @@
-# Sotamed-AI-SpeechClinic-ENG
